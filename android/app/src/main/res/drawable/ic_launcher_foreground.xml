@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Foreground art inset so the full Lava Sprint icon stays visible under
+     any adaptive-icon mask (circle, squircle, teardrop, etc). Start at 16%;
+     raise to 17-19% if a mask still clips the art, lower to 10-12% if it
+     ends up looking too small. -->
+<inset xmlns:android="http://schemas.android.com/apk/res/android"
+    android:drawable="@drawable/ic_launcher_foreground_art"
+    android:insetLeft="16%"
+    android:insetTop="16%"
+    android:insetRight="16%"
+    android:insetBottom="16%" />

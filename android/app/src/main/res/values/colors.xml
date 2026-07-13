@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark obsidian tone sampled from the corners of the Lava Sprint icon
+         art, used behind the adaptive icon foreground and splash screen. -->
+    <color name="launch_bg">#1A0E0A</color>
+</resources>
